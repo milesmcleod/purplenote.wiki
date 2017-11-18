@@ -29,7 +29,7 @@ Purplenote, an Evernote clone, is an application that facilitates quick, easy, a
   * Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Rich-text editing
-  * Users are provided with a rich-text editor that provides the following features:
+  * Users are provided with a rich-text editor with the following features:
     * Font
     * Font-size
     * Font color, weight, italics, underline, strikethrough
