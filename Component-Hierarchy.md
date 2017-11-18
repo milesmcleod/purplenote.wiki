@@ -52,7 +52,8 @@
 * Route: '/#/home'
 * State: `entities`, `session`
 * `BarNav`
-  * Contains several `<ul>`'s that hold buttons that show the following components
+  * Contains several `<ul>`'s that hold dummy buttons, button to empty (new) note, button to search, or buttons that show the following components
+* `SearchModalContainer` + `Search` _unsure of how to implement this_
 * `NotesNav`
   * State: `entities.notes`, `entities.notebooks`
   * Components:
@@ -70,12 +71,12 @@
     * `NotebooksHeader`
       * Includes button to `NewNotebookModalContainer`
       * Components:
-        * `NotebooksSearchContainer` + `NotebooksSearch` `//not sure about how this will be implemented`
+        * `NotebooksSearchContainer` + `NotebooksSearch` _not sure about how this will be implemented_
         * `NewNotebookModalContainer` + `NewNotebookModal`
     * `NotebooksIndexContainer` + `NotebooksIndex`
       * State: `entities.notebooks`
       * Components:
-        * `NotebooksIndexItemContainer` + `NotebooksIndexItem` `//not sure if i need a container here`
+        * `NotebooksIndexItemContainer` + `NotebooksIndexItem` _not sure if i need a container here_
           * State: `entities.notebooks[:id]`
         * `TrashContainer` + 'Trash'
           * State: `entities.trash.count`
@@ -84,22 +85,33 @@
     * `TagsHeader`
       * Includes button to `NewTagModalContainer`
       * Components:
-        * `TagsSearchContainer` + `TagsSearch` `//also not sure about how this will be implemented`
+        * `TagsSearchContainer` + `TagsSearch` _also not sure about how this will be implemented_
         * `NewTagModalContainer` + `NewTagModal`
     * `TagsIndexContainer` + `TagsIndex`
       * State: `entities.tags`
       * Components:
-        * `TagsIndexItemContainer` + `TagsIndexItem` `//also not sure if i need a container here`
+        * `TagsIndexItemContainer` + `TagsIndexItem` _also not sure if i need a container here_
           * State: `entities.tags[:id]`
 * `ShortcutsNav` (show/hide)
   * Components:
     * `ShortcutsIndexContainer` + `ShortcutsIndex`
       * State: 'entities.shortcuts', 'entities.notes', 'entities.notebooks'
       * Components:
-        * `ShortcutsIndexItemContainer` + `ShortcutsIndexItem` `//and again, not sure if i need a container here`
+        * `ShortcutsIndexItemContainer` + `ShortcutsIndexItem` _and again, not sure if i need a container here_
           * State: `entities[entities.shortcuts[:id].shortcuttableType][entities.shortcuts[:id]:shortcuttableId]`
 * `UserNav` (show/hide)
   * State: `entities.session.currentUser`
   * Contains a `<ul>` of dummy links
 
 ### MainNote
+* Route: '/#/home/note/:noteid' _wondering how this will conflict with my use of routes for selecting tags and notebooks in the nav_
+* State: `entities`, `session`
+* Components:
+  * `NoteHeaderContainer` + `NoteHeader`
+    * State: `entities.notes[:id]`
+  * `NoteBodyContainer` + `NoteBody`
+    * State: `entities.notes[:id]`
+    * Components: _this is the part i am least sure of and will need to learn more about_
+      * `NoteMetaEditorContainer` _change notebook, add tags_
+      * `NoteEditorToolbar` _rich-text editing_
+      * `NoteContents` _actual content_
