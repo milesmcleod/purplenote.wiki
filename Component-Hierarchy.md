@@ -6,6 +6,14 @@
   * `App`
     * `FrontPage`
     * `Home`
+      * `Sidebar`
+        * `BarNav`
+        * `NotesNav`
+        * `NotebooksNav`
+        * `TagsNav`
+        * `ShortcutsNav`
+        * `User`
+      * `MainNote`
 
 ## FrontPage
 
@@ -26,14 +34,15 @@
       * State: `errors.sessionErrors`
     * `BusinessPitch`
     * `WhyPurplenote`
-      * A `<ul>` of reasons why Purplenote is the best.
+      * A `<ul>` of reasons why Purplenote is the best (dummy links)
       * A `<Link to=""  />` `SignUpContainer` + `SignUpModal` (different from `SignUp` component, same functionality)
-      * `TipsAndStories`
+      * `TipsAndStories` (dummy links)
 
 ### Footer
 * `Footer`
   * Exact Route: `/#`
   * This component will only be rendered on the home page.
+  * Contains several `<ul>`'s of dummy links
 
 **Note:** All other components are rendered inside of `Home`...
 
@@ -52,7 +61,7 @@
       * State: `entities.notebooks[:id]`, `entities.tags[:id]`
     * `NotesIndexContainer` + `NotesIndex`
       * State: `entities.notes`, `entities.notebooks`
-      * Always visible, except when `SideBar` is hidden by fullscreen option in `Note` component
+      * Always visible, except when `SideBar` is hidden by fullscreen option in `MainNote` component
       * Components:
         * `NotesIndexItemContainer` + `NotesIndexItem`
           * State: `entities.notes[:id]`
@@ -90,3 +99,7 @@
         * `ShortcutsIndexItemContainer` + `ShortcutsIndexItem` `//and again, not sure if i need a container here`
           * State: `entities[entities.shortcuts[:id].shortcuttableType][entities.shortcuts[:id]:shortcuttableId]`
 * `User` (show/hide)
+  * State: `entities.session.currentUser`
+  * Contains a `<ul>` of dummy links
+
+### MainNote
