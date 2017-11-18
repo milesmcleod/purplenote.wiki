@@ -21,7 +21,7 @@ Sample state:
       1: {
         id: 1,
         title: "first note",
-        contents: 'note_1_url',
+        contents: noteObject1, //unsure of how these will be stored; will be using QuillJS
         notebookId: 1,
         tagIds: [],
         shortcutId: 2,
@@ -30,7 +30,7 @@ Sample state:
       2: {
         id: 2,
         title: "second note",
-        contents: 'note_2_url',
+        contents: noteObject2,
         notebookId: 1,
         tagIds: [1],
         shortcutId: null,
@@ -39,7 +39,7 @@ Sample state:
       3: {
         id: 3,
         title: "third note",
-        contents: 'note_3_url',
+        contents: noteObject3,
         notebookId: 1,
         tagIds: [1, 2],
         shortcutId: null,
@@ -48,7 +48,7 @@ Sample state:
       4: {
         id: 4,
         title: "first note",
-        contents: 'note_4_url',
+        contents: noteObject4,
         notebookId: 2,
         tagIds: [],
         shortcutId: 4,
