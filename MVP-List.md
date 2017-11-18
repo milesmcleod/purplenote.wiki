@@ -1,3 +1,7 @@
+# MVP List
+
+Purplenote, an Evernote clone, is an application that facilitates fast, easy, and flexible note-taking. 
+
 1. New account creation, login, and guest/demo login
 2. A production README
 3. Hosting on Heroku
