@@ -12,7 +12,7 @@
         * `NotebooksNav`
         * `TagsNav`
         * `ShortcutsNav`
-        * `User`
+        * `UserNav`
       * `MainNote`
 
 ## FrontPage
@@ -98,7 +98,7 @@
       * Components:
         * `ShortcutsIndexItemContainer` + `ShortcutsIndexItem` `//and again, not sure if i need a container here`
           * State: `entities[entities.shortcuts[:id].shortcuttableType][entities.shortcuts[:id]:shortcuttableId]`
-* `User` (show/hide)
+* `UserNav` (show/hide)
   * State: `entities.session.currentUser`
   * Contains a `<ul>` of dummy links
 
