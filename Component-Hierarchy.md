@@ -49,7 +49,7 @@
 ## Home
 
 ### Sidebar (show/hide)
-* Route: '/#/home'
+* Route: `/#/home`
 * State: `entities`, `session`
 * `BarNav`
   * Contains several `<ul>`'s that hold dummy buttons, button to empty (new) note, button to search, or buttons that show the following components
