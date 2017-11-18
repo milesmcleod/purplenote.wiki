@@ -41,9 +41,10 @@
 
 ## Frontend Routes
 
-* `/signup` -`/` should redirect here if not logged in
-* `/login
+* `/` -show front page
+* `/login`
 * `/home` -`/` should redirect here if logged in
+* `/signup` -`/home` should redirect here if not logged in
 * `/home#n=:noteId` -show a note
 * `/home#b=:noteBookId` -show a notebook's associated notes in the nav
 * `/home#t=:tagId` -show a tag's associated notes in the nav
