@@ -8,7 +8,7 @@ Sample state:
         id: 1,
         title: "the great notebook",
         noteIds: [1, 2, 3],
-        shortcutId: 1
+        shortcutId: 1,
       },
       2: {
         id: 2,
@@ -24,7 +24,8 @@ Sample state:
         contents: 'note_1_url',
         notebookId: 1,
         tagIds: [],
-        shortcutId: 2
+        shortcutId: 2,
+        trashBoolean: false
       },
       2: {
         id: 2,
@@ -32,7 +33,8 @@ Sample state:
         contents: 'note_2_url',
         notebookId: 1,
         tagIds: [1],
-        shortcutId: null
+        shortcutId: null,
+        trashBoolean: false
       },
       3: {
         id: 3,
@@ -40,7 +42,8 @@ Sample state:
         contents: 'note_3_url',
         notebookId: 1,
         tagIds: [1, 2],
-        shortcutId: null
+        shortcutId: null,
+        trashBoolean: false
       },
       4: {
         id: 4,
@@ -48,7 +51,8 @@ Sample state:
         contents: 'note_4_url',
         notebookId: 2,
         tagIds: [],
-        shortcutId: 4
+        shortcutId: 4,
+        trashBoolean: false
       },
     },
     tags: {
@@ -79,6 +83,10 @@ Sample state:
         shortcuttableType: "note",
         shortcuttableId: 4
       }
+    },
+    trash: {
+      noteIds: [],
+      count: 0
     }
   },
   ui: {
