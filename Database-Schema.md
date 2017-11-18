@@ -27,8 +27,42 @@
 
 ## `notebooks`
 
-## `taggings`
+| column name      | data type  | details                        |
+| ---------------- |:----------:| ------------------------------:|
+| `id`             | integer    | not null, primary key          |
+| `title`          | string     | not null                       |
+| `owner_id`       | integer    | not null, indexed, foreign key |
+| `shortcut_id`    | integer    | foreign key                    |
+| `created_at`     | datetime   | not null                       |
+| `updated_at`     | datetime   | not null                       |
+
+## `taggings` (joins table)
+
+| column name      | data type  | details                        |
+| ---------------- |:----------:| ------------------------------:|
+| `id`             | integer    | not null, primary key          |
+| `tag_id`         | integer    | not null, indexed, foreign key |
+| `note_id`        | integer    | not null, indexed, foreign key |
+| `created_at`     | datetime   | not null                       |
+| `updated_at`     | datetime   | not null                       |
 
 ## `tags`
 
+| column name      | data type  | details                        |
+| ---------------- |:----------:| ------------------------------:|
+| `id`             | integer    | not null, primary key          |
+| `title`          | string     | not null                       |
+| `owner_id`       | integer    | not null, indexed, foreign key |
+| `created_at`     | datetime   | not null                       |
+| `updated_at`     | datetime   | not null                       |
+
 ## `shortcuts`
+
+| column name         | data type  | details                        |
+| ------------------- |:----------:| ------------------------------:|
+| `id`                | integer    | not null, primary key          |
+| `owner_id`          | integer    | not null, indexed, foreign key |
+| `shortcuttable_id`  | integer    | not null, indexed, foreign key |
+| `shortcuttable_type`| string     | not null                       |
+| `created_at`        | datetime   | not null                       |
+| `updated_at`        | datetime   | not null                       |
