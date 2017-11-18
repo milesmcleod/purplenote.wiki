@@ -2,14 +2,14 @@ Welcome to the purplenote wiki!
 
 #Purplenote Proposal
 
-+[MVP List](mvp-list)
+* [MVP List](mvp-list)
 
-+[Schema](schema)
+* [Schema](schema)
 
-+[Routes](routes)
+* [Routes](routes)
 
-+[Sample State](sample-state)
+* [Sample State](sample-state)
 
-+[Component Hierarchy](component-hierarchy)
+* [Component Hierarchy](component-hierarchy)
 
-+[Wireframes](wireframes)
+* [Wireframes](wireframes)
