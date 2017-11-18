@@ -41,35 +41,52 @@
 
 ### Sidebar (show/hide)
 * Route: '/#/home'
-* State: `entities`
+* State: `entities`, `session`
 * `BarNav`
   * Contains several `<ul>`'s that hold buttons that show the following components
 * `NotesNav`
   * State: `entities.notes`, `entities.notebooks`
   * Components:
-    * `NotesHeaderContainer` + `NotesHeader` (only show when a notebook is selected in `Notebooks`)
-      * Route: `/#/home/:notebookId`
-      * State: `entities.notebooks[:id]`
+    * `NotesHeaderContainer` + `NotesHeader` (only show when notes are selected via `Notebooks` or `Tags`)
+      * Route: `/#/home/notebook/:notebookId` or `/#/home/tag/:tagId`
+      * State: `entities.notebooks[:id]`, `entities.tags[:id]`
     * `NotesIndexContainer` + `NotesIndex`
       * State: `entities.notes`, `entities.notebooks`
       * Always visible, except when `SideBar` is hidden by fullscreen option in `Note` component
       * Components:
         * `NotesIndexItemContainer` + `NotesIndexItem`
           * State: `entities.notes[:id]`
-*`NotebooksNav`
-  * State: `entities.notebooks`, `entities.trash`
+* `NotebooksNav` (show/hide)
   * Components:
     * `NotebooksHeader`
+      * Includes button to `NewNotebookModalContainer`
       * Components:
         * `NotebooksSearchContainer` + `NotebooksSearch` `//not sure about how this will be implemented`
         * `NewNotebookModalContainer` + `NewNotebookModal`
-    * `NotebooksIndexContainer` + `NotebooksIndex` (show/hide)
+    * `NotebooksIndexContainer` + `NotebooksIndex`
       * State: `entities.notebooks`
       * Components:
-        * `NotebooksIndexItemContainer` + `NotebooksIndexItem`
+        * `NotebooksIndexItemContainer` + `NotebooksIndexItem` `//not sure if i need a container here`
           * State: `entities.notebooks[:id]`
         * `TrashContainer` + 'Trash'
-          * State: `entities.trash`
-* `Shortcuts` (show/hide)
-* `Tags` (show/hide)
+          * State: `entities.trash.count`
+* `TagsNav` (show/hide)
+  * Components:
+    * `TagsHeader`
+      * Includes button to `NewTagModalContainer`
+      * Components:
+        * `TagsSearchContainer` + `TagsSearch` `//also not sure about how this will be implemented`
+        * `NewTagModalContainer` + `NewTagModal`
+    * `TagsIndexContainer` + `TagsIndex`
+      * State: `entities.tags`
+      * Components:
+        * `TagsIndexItemContainer` + `TagsIndexItem` `//also not sure if i need a container here`
+          * State: `entities.tags[:id]`
+* `ShortcutsNav` (show/hide)
+  * Components:
+    * `ShortcutsIndexContainer` + `ShortcutsIndex`
+      * State: 'entities.shortcuts', 'entities.notes', 'entities.notebooks'
+      * Components:
+        * `ShortcutsIndexItemContainer` + `ShortcutsIndexItem` `//and again, not sure if i need a container here`
+          * State: `entities[entities.shortcuts[:id].shortcuttableType][entities.shortcuts[:id]:shortcuttableId]`
 * `User` (show/hide)
