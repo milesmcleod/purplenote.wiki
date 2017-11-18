@@ -104,7 +104,7 @@
   * Contains a `<ul>` of dummy links
 
 ### MainNote
-* Route: '/#/home/note/:noteid' _wondering how this will conflict with my use of routes for selecting tags and notebooks in the nav_
+* Route: `/#/home/note/:noteid` _wondering how this will conflict with my use of routes for selecting tags and notebooks in the nav_
 * State: `entities`, `session`
 * Components:
   * `NoteHeaderContainer` + `NoteHeader`
