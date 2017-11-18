@@ -1,6 +1,6 @@
 Welcome to the purplenote wiki!
 
-#Purplenote Proposal
+# Purplenote Proposal
 
 * [MVP List](mvp-list)
 
