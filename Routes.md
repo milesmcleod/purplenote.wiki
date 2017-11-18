@@ -39,6 +39,8 @@
 * `POST /api/shortcuts` -create new shortcut
 * `DELETE /api/shortcuts` -delete shortcut
 
+____
+
 ## Frontend Routes
 
 * `/` -show front page
