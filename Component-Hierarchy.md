@@ -1,3 +1,3 @@
-#React Component Hierarchy# 
+##React Component Hierarchy
 
-#Functional Component Hierarchy# 
+##Functional Component Hierarchy
