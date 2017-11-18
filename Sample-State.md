@@ -1,5 +1,6 @@
 Sample state:
 
+```javascript
     {
       entities: {
         notebooks: {
@@ -94,3 +95,4 @@ Sample state:
         }
       }
     }
+```
