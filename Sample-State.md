@@ -22,7 +22,7 @@ Sample state:
         id: 1,
         title: "first note",
         contents: noteObject1,
-          //unsure of how these will be stored;
+          //unsure of how note contents will be stored;
           //will be using QuillJS
         notebookId: 1,
         tagIds: [],
