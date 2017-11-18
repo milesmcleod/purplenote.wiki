@@ -36,6 +36,7 @@ Purplenote, an Evernote clone, is an application that facilitates quick, easy, a
     * Checkbox, bulleted list, and numbered list
     * Text-allignment, indenting, and unindenting
   * Note formatting is saved and is present when notes are loaded into the editor
+  * Toolbar is responsive to screen width and places formatting features into a dropdown when there is no room to display them
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
