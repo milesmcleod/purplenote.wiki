@@ -6,6 +6,7 @@
 | ------------------- | ---------- | ------------------------------ |
 | `id`                | integer    | not null, primary key          |
 | `email`             | string     | not null, indexed, unique      |
+| `username`          | string     | not null, indexed, unique      |
 | `img_url`           | string     | not null                       |
 | `password_digest`   | string     | not null                       |
 | `session_token`     | string     | not null, indexed, unique      |
