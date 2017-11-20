@@ -36,13 +36,13 @@
 
 ![](https://github.com/milesmcleod/purplenote-wireframes/blob/master/frames/notebooks_nav.png)
 
-## Select Notebook
-
-![](https://github.com/milesmcleod/purplenote-wireframes/blob/master/frames/select_notebook.png)
-
 ## Select Tag
 
 ![](https://github.com/milesmcleod/purplenote-wireframes/blob/master/frames/select_tag.png)
+
+## Select Notebook
+
+![](https://github.com/milesmcleod/purplenote-wireframes/blob/master/frames/select_notebook.png)
 
 ## Shortcuts Nav
 
