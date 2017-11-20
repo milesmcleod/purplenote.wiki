@@ -2,7 +2,7 @@
 
 ![](https://github.com/milesmcleod/purplenote-wireframes/blob/master/frames/frontpage.png)
 
-* This might be way too much. I'm sure I could get away with alot less than this, and will probably end up cutting most of this page out. That said, I'd love to try it. For now, I just used the text on the Evernote website, but I can easily change it to make it original.
+* This might be way too much. I'm sure I could get away with alot less than this, and will probably end up cutting most of this page out. That said, I'd love to try it if and when I complete the MVPs. For now, I just used the text on the Evernote website, but I can easily change it to make it original.
 
 ## Front Page Alternate NavBar
 * Displays when user has scrolled beyond the signup section of the front page
