@@ -34,7 +34,7 @@
 
 ## Tags Nav
 
-![](https://github.com/milesmcleod/purplenote-wireframes/blob/master/frames/notebooks_nav.png)
+![](https://github.com/milesmcleod/purplenote-wireframes/blob/master/frames/tags_nav.png)
 
 ## Select Tag
 
