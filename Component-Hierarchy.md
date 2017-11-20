@@ -79,8 +79,8 @@
     * `NotebooksIndexContainer` + `NotebooksIndex`
       * State: `entities.notebooks`
       * Components:
-        * `NotebooksIndexItemContainer` + `NotebooksIndexItem` _not sure if i need a container here_
-          * State: `entities.notebooks[:id]`
+        * `NotebooksIndexItem`
+          * Prop: entities.notebooks[:id]
         * `TrashContainer` + 'Trash'
           * State: `entities.trash.count`
 * `TagsNav` (show/hide)
@@ -100,14 +100,14 @@
     * `ShortcutsIndexContainer` + `ShortcutsIndex`
       * State: 'entities.shortcuts', 'entities.notes', 'entities.notebooks'
       * Components:
-        * `ShortcutsIndexItemContainer` + `ShortcutsIndexItem` _and again, not sure if i need a container here_
-          * State: `entities[entities.shortcuts[:id].shortcuttableType][entities.shortcuts[:id]:shortcuttableId]`
+        * `ShortcutsIndexItem`
+          * Prop: `entities[entities.shortcuts[:id].shortcuttableType][entities.shortcuts[:id]:shortcuttableId]`
 * `UserNav` (show/hide)
   * State: `entities.session.currentUser`
   * Contains a `<ul>` of dummy links
 
 ### MainNote
-* Route: `/#/home/note/:noteid` _wondering how this will conflict with my use of routes for selecting tags and notebooks in the nav_
+* Route: `/#/home/note/:noteid` _use UI to track which nav is visible; that way, use this route, and avoid route conflicts_
 * State: `entities`, `session`
 * Components:
   * `NoteHeaderContainer` + `NoteHeader`
