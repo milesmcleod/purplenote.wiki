@@ -5,6 +5,9 @@
 * `Root`
   * `App`
     * `FrontPage`
+      * `NavBar`
+      * `FrontPageBody`
+      * `Footer`
     * `Home`
       * `Sidebar`
         * `BarNav`
