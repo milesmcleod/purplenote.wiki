@@ -6,7 +6,7 @@ Welcome to the purplenote wiki!
 
 * [MVP List](mvp-list)
 
-* [Schema](schema)
+* [Database Schema](database-schema)
 
 * [Routes](routes)
 
