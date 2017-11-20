@@ -60,13 +60,11 @@ Sample state:
     tags: {
       1: {
         id: 1,
-        title: "lyrics",
-        noteIds: [2, 3]
+        title: "lyrics"
       }
       2: {
         id: 2,
-        title: "finished songs",
-        noteIds: [3]
+        title: "finished songs"
       }
     },
     shortcuts: {
