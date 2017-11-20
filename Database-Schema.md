@@ -20,6 +20,7 @@
 | `id`                | integer    | not null, primary key          |
 | `title`             | string     | not null                       |
 | `contents`          | string     | not null                       |
+| `owner_id`          | integer    | not null, indexed, foreign key |
 | `notebook_id`       | integer    | not null, indexed, foreign key |
 | `shortcut_id`       | integer    | foreign key                    |
 | `trash_boolean`     | boolean    | not null                       |
