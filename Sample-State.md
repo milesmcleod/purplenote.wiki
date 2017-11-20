@@ -90,7 +90,8 @@ Sample state:
     }
   },
   ui: {
-    loadingBoolean: false
+    loadingBoolean: false,
+    navShown: "notebooks"
   },
   errors: {
     sessionErrors: []
