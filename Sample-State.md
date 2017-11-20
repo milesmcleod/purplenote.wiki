@@ -101,6 +101,7 @@ Sample state:
     currentUser: {
       id: 9,
       email: "email123@gmail.com",
+      username: "username123",
       imgUrl: "sample_url"
     }
   }
