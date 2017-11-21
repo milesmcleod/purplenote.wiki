@@ -6,7 +6,7 @@
   * `App`
     * `Splash`
       * `NavBar`
-      * `FrontPageBody`
+      * `SplashBody`
       * `Footer`
     * `Home`
       * `Sidebar`
