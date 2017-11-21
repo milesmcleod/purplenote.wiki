@@ -4,7 +4,7 @@
 
 * `Root`
   * `App`
-    * `FrontPage`
+    * `Splash`
       * `NavBar`
       * `FrontPageBody`
       * `Footer`
@@ -18,7 +18,7 @@
         * `UserNav`
       * `MainNote`
 
-## FrontPage
+## Splash
 
 ### Navbar
 * `NavBar`
@@ -28,8 +28,8 @@
     * `LogInContainer` + `LogIn`
       * State: `errors`, `session`
 
-### FrontPageBody
-* `FrontPageBody`
+### SplashBody
+* `SplashBody`
   * Exact Route: `/#`
   * State: `errors`
   * Components
