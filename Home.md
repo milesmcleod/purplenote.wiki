@@ -1,6 +1,6 @@
 Welcome to the purplenote wiki!
 
-[Purplenote Heroku]() (this link is not yet functional)
+[Purplenote Heroku](https://purplenote.herokuapp.com)
 
 # Purplenote Proposal
 
