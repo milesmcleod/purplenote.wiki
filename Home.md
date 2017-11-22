@@ -1,6 +1,6 @@
 Welcome to the purplenote wiki!
 
-<a href="https://purplenote.herokuapp.com" target="_blank">Purplenote Heroku</a>
+[Purplenote Heroku](https://purplenote.herokuapp.com)
 
 # Purplenote Proposal
 
