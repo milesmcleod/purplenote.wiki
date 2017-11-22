@@ -91,6 +91,7 @@ Sample state:
   },
   ui: {
     loadingBoolean: false,
+    splashNavType: undefined,
     navShown: "notebooks"
   },
   errors: {
