@@ -18,7 +18,7 @@
 
 ### `notes`
 
-* `GET` /api/notes` -fetch all of current_user's notes
+* `GET /api/notes` -fetch all of current_user's notes
 * `POST /api/notes` -create new note
 * `PATCH /api/notes` -edit note
 * `DELETE /api/notes` -delete note
