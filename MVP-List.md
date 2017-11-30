@@ -43,8 +43,6 @@ Purplenote, an Evernote clone, is an application that facilitates quick, easy, a
 
 ### 8. Bonus: Search
 
-### 9. Bonus: Reminders
+### 9. Bonus: Shortcuts
 
 ### 10. Bonus: Auto save
-
-### 11: Bonus: Code blocks, file attachment, divider lines, and tables in the rich-text editor.
